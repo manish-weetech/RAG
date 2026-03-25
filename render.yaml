@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: rag-backend
+    env: docker
+    rootDir: backend
+    dockerfilePath: ./Dockerfile
+    autoDeploy: true
+    envVars:
+      - key: DB_CONNECTION
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: SECRET_KEY
+        generateValue: true
+      - key: ALGORITHM
+        value: HS256
+      - key: EXP_TIME
+        value: 30

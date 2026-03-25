@@ -1,0 +1,17 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# FastAPI / Uvicorn
+*.log
+
+# Environment
+.env
+
+# Databases & local files
+chroma_db/
+temp_files/
+.pytest_cache/
